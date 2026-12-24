@@ -42,6 +42,9 @@ serviceAccount:
 # -- Extra environment
 extraEnv: []
 
+# -- Print DBI errors in communication server logs (env OCS_DBI_PRINT_ERROR)
+dbiPrintError: "0"
+
 # -- PHP configuration
 # https://www.php.net/manual/ini.core.php
 phpconfig:
