@@ -1,6 +1,6 @@
 # ocsinventory
 
-![Version: 0.3.2](https://img.shields.io/badge/Version-0.3.2-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2.12.4](https://img.shields.io/badge/AppVersion-2.12.4-informational?style=flat-square)
+![Version: 0.3.3](https://img.shields.io/badge/Version-0.3.3-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2.12.4](https://img.shields.io/badge/AppVersion-2.12.4-informational?style=flat-square)
 
 Open Computers and Software Inventory Next Generation is an assets management and deployment solution.
 
@@ -63,6 +63,7 @@ helm delete ocsinventory
 | database.password | string | `""` | Database password. db-password in the secret |
 | database.root_password | string | `""` | The password for the user root - root-pass in the secret |
 | database.username | string | `""` | Database username. db-user in the secret |
+| dbiPrintError | string | `"0"` | Print DBI errors in communication server logs (env OCS_DBI_PRINT_ERROR) |
 | deployment.annotations | object | `{}` | Deployment annotations |
 | deployment.labels | object | `{}` | Deployment labels |
 | deployment.replicaCount | int | `1` | Number of replicas to be deployed |

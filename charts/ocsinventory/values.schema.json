@@ -40,6 +40,10 @@
                 }
             }
         },
+        "dbiPrintError": {
+            "description": "Print DBI errors in communication server logs (env OCS_DBI_PRINT_ERROR)",
+            "type": "string"
+        },
         "deployment": {
             "type": "object",
             "properties": {
@@ -112,33 +116,7 @@
             "type": "object",
             "properties": {
                 "annotations": {
-                    "type": "object",
-                    "properties": {
-                        "cert-manager.io/cluster-issuer": {
-                            "type": "string"
-                        },
-                        "kubernetes.io/ingress.class": {
-                            "type": "string"
-                        },
-                        "nginx.ingress.kubernetes.io/app-root": {
-                            "type": "string"
-                        },
-                        "nginx.ingress.kubernetes.io/force-ssl-redirect": {
-                            "type": "string"
-                        },
-                        "nginx.ingress.kubernetes.io/proxy-body-size": {
-                            "type": "string"
-                        },
-                        "nginx.ingress.kubernetes.io/proxy-connect-timeout": {
-                            "type": "string"
-                        },
-                        "nginx.ingress.kubernetes.io/proxy-read-timeout": {
-                            "type": "string"
-                        },
-                        "nginx.ingress.kubernetes.io/proxy-send-timeout": {
-                            "type": "string"
-                        }
-                    }
+                    "type": "object"
                 },
                 "basicauth": {
                     "type": "object",
