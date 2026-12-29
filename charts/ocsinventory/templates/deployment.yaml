@@ -66,7 +66,7 @@ spec:
           - name: OCS_SSL_ENABLED
             value: "0"
           - name: OCS_DBI_PRINT_ERROR
-            value: "0"
+            value: {{ .Values.dbiPrintError | default "0" | quote }}
           {{- with .Values.extraEnv }}
           {{- toYaml . | nindent 10 }}
           {{- end}}
